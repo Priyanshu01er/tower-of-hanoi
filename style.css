@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #202635;
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.controls {
+    margin: 20px;
+}
+
+input, button {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: #22c55e;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+button:hover {
+    background-color: #16a34a;
+}
+
+.towers {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 60px;
+    height: 300px;
+    margin-top: 40px;
+}
+
+.tower {
+    width: 200px;
+    height: 250px;
+    border-bottom: 6px solid white;
+    position: relative;
+}
+
+.rod {
+    width: 8px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.disk {
+    height: 20px;
+    position: absolute;
+    border-radius: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.disk1 { width: 60px; background: #f87171; }
+.disk2 { width: 80px; background: #fb923c; }
+.disk3 { width: 100px; background: #facc15; }
+.disk4 { width: 120px; background: #4ade80; }
+.disk5 { width: 140px; background: #60a5fa; }
+
+footer {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #cbd5f5;
+}
